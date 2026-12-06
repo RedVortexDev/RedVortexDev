@@ -1,7 +1,5 @@
 # RedVortex
 Hello! I'm a Java & Web developer, alongside some others.
-* Working for [@MCDiamondFire](https://github.com/MCDiamondFire/)
-* Modding at [@now-this-is-crazy](https://github.com/Now-this-is-crazy/)
 
 [![Red's Wakapi Stats](https://readme-stats-dusky-two.vercel.app/api/wakatime?api_domain=wakapi.dev&username=redvtx&langs_count=5&theme=catppuccin_mocha&custom_title=Language%20By%20Time%20(7d))](https://wakapi.dev/)
 
@@ -11,7 +9,6 @@ Hello! I'm a Java & Web developer, alongside some others.
 * CSS, TailwindCSS, SCSS
 * C#, JS (Node, Express), TS, Python
 * SQL, MongoDB, Git
-## Contact
-Discord **`<snip>`**
 
-Check out my [DiamondFire-related website](https://red.dfonline.dev/) coded in Svelte and TypeScript!
+## Contact
+Relay Email **`nv9imwce6@mozmail.com`**
